@@ -1,13 +1,20 @@
 package main
 
 import (
-	"gin-hello-world/routes"
-	"gin-hello-world/utils"
+	"gin-cuisineberg/routes"
+	"gin-cuisineberg/utils"
+	"log"
 
 	"github.com/gin-gonic/gin"
+	"github.com/joho/godotenv"
 )
 
 func main() {
+	// Load .env file
+	if err := godotenv.Load(); err != nil {
+		log.Println("No .env file found or error loading .env")
+	}
+
 	// Connect to MongoDB
 	if err := utils.ConnectDB(); err != nil {
 		panic("Failed to connect to MongoDB: " + err.Error())

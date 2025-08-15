@@ -2,8 +2,8 @@ package routes
 
 import (
 	"context"
-	"gin-hello-world/models"
-	"gin-hello-world/utils"
+	"gin-cuisineberg/models"
+	"gin-cuisineberg/utils"
 	"net/http"
 	"time"
 
