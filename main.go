@@ -28,5 +28,6 @@ func main() {
 	routes.RegisterOrderRoutes(r)
 	routes.RegisterFeedbackRoutes(r)
 	routes.RegisterReviewRoutes(r)
+	routes.RegisterItemsRoutes(r)
 	r.Run()
 }
